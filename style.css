@@ -9,14 +9,14 @@
     box-sizing: border-box;
 }
 
-:root {
+/* :root {
     --ff-primary: "DM Sans", sans-serif;
     --neutral-0: #ffffff;
     --neutral-100: #f0f1f5;
     --neutral-600: #1d1e20;
     --primary-200: #cbc8ff;
     --primary-500: #673de5;
-}
+} */
 
 * {
     font-family: var(--ff-primary);
@@ -30,8 +30,8 @@
 header {
     display: flex;
     flex-direction: row;
-    justify-content:space-between;
-    align-items:flex-end;
+    justify-content: space-between;
+    align-items: flex-end;
     vertical-align: middle;
     max-width: 1326x;
     width: 100%;
@@ -41,39 +41,38 @@ header {
     position: sticky;
     gap: 32px;
     margin: 0;
-    background-color: rgb(255,255,255);
-    z-index: 1;
+    background-color: rgb(255, 255, 255);
+    z-index: 2;
 }
 
-.header-logo-hostinger{
+.header-logo-hostinger {
     margin: 0;
-    padding: 29px 0 29px 40px ;
+    padding: 29px 0 29px 40px;
     cursor: pointer;
 }
 
 .menu-links-header {
-    align-items:center;
+    align-items: center;
     display: inline-block;
     border: 0;
     margin: 0;
     padding: 0;
     border-radius: 0;
-    flex-grow: 1; 
+    flex-grow: 1;
     gap: 32px;
     overflow: initial;
-    color: rgb(29,30,32);
-    font-weight:400;
+    color: rgb(29, 30, 32);
+    font-weight: 400;
     font-size: 16px;
-    z-index: 1;
 }
 
-nav{
+nav {
     display: flex;
     gap: 32px;
 }
 
 .btn-right-header {
-    display:flex;
+    display: flex;
     flex-direction: row;
     justify-content: center;
     padding: 20px 40px;
@@ -101,18 +100,20 @@ img {
     padding: 0;
     border-radius: 4px;
     text-decoration: none;
-    vertical-align:baseline;
+    vertical-align: baseline;
     align-items: center;
     cursor: pointer;
     display: flex;
     gap: 4px;
     font-weight: 700;
 }
-.account-btn {
+
+.account-btn a {
     margin: 0;
     padding: 11px 15px;
     align-items: center;
-    background-color: rgb(255,255,255);
+    background-color: rgb(255, 255, 255);
+    border: #070707;
     border-radius: 8px;
     cursor: pointer;
     display: inline-flex;
@@ -120,14 +121,170 @@ img {
     justify-content: center;
     position: relative;
     text-wrap: nowrap;
-    width: fit-content;
+    width: 100%;
     font-weight: 700;
     font-size: 16px;
 }
 
+.account-btn a:hover {
+    background-color: #928e8e;
+    border-radius: 8px;
+}
+
 /* SECCIÓN HERO */
 
+.section-hero {
+    background-color: rgb(0, 0, 0);
+    padding: 40px 0 0 96px;
+    /* este lo puse asi a ojo porque no sabía como agrandar el background negro, me quedaba chiquito */
+    margin: 0%;
+    height: 100%;
+    width: 100%;
+    /*  display: flex;
+    flex-direction: row;
+    justify-content: center; */
+}
 
+.section-hero-content{
+    box-sizing: border-box;
+    font-size: 16px;
+    .subtitle_2{
+    font-size: 20px;
+    font-weight: 700px;
+    color: #8C85FF;
+    line-height: 24px;
+    margin: 16px 0 32px;
+}
+
+}
+.section-hero-articles {
+    padding: 36px 0 96px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+    max-width: 1208px;
+    align-items: center;
+    border-radius: 4px;
+    margin: 0 59px;
+    .subtitle_1{
+    font-size: 20px;
+    font-weight: 700px;
+    color: #8C85FF;
+    line-height: 24px;
+    }
+}
+
+.hero-info{
+    min-width: 440px;
+}
+
+.title{
+    font-size: 36px;
+    color: #FFFFFF;
+    margin: 0 0 24px 0;
+}
+
+.list{
+    font-size: 16px;
+    color:#FFFFFF;
+    line-height: 24px;
+    align-items: center;
+    margin: 0 0 24px 0;
+    list-style-type:none;
+    margin: 2px;
+}
+
+.span_1-hero-info{
+    color:#FFFFFF;
+    font-size: 16px;
+}
+.span_2-hero-info{
+    color:#FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.btn-oferta a{
+    margin: 0;
+    font-size: 16px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    gap: 12px;
+    padding: 11px 47px;
+    background-color: #D63163;
+    border: #D63163;
+    border-radius: 7px;
+    color: #FFFFFF;
+    font-weight: 700;
+    width: 100%;
+}
+.btn-oferta a:hover{
+    background-color: rgb(178,40,82);
+}
+
+.paragraph-article{
+    color: #FFFFFF;
+    margin: 26px 0 0 0;
+    font-family: "DM Sans", sans-serif;
+}
+
+.hero-img{
+    margin: 0;
+    padding: o;
+    
+}
+
+.hero-img-1{
+    height: 412px;
+    width: 700px;
+    align-items: baseline;
+}
+
+.span-opinion{
+    padding: 0 0 40px 0;
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+}
+
+.span-op2{
+    padding: 0;
+    text-decoration: underline;
+    margin-right: 8px;
+    vertical-align: middle;
+    margin: 2px 4px 4px 0;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.span-op3{
+    font: inherit;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+}
+
+
+.span-separation{
+    color: #FFFFFF;
+    margin: 0 16px;
+}
+
+.span-recomendation{
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+.span-recomendation-2{
+    font-weight: 700;
+    font-size: 16px;
+}
 
 
 
@@ -141,7 +298,7 @@ img {
     /* color: #f8f9fa; 
     line-height: 24px;
     font-weight: 400;  */
-} 
+}
 
 .paragraph {
     font-size: 16px;
@@ -227,4 +384,4 @@ img {
 .section-btn-empezar a:hover {
     background-color: #5025d1;
     cursor: pointer;
-} 
+}
