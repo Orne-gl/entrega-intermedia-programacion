@@ -38,12 +38,13 @@ header {
     min-height: 88px;
     max-height: 88px;
     align-items: center;
-    position: sticky;
+    position: fixed;
     gap: 32px;
     margin: 0;
     background-color: rgb(255, 255, 255);
     z-index: 2;
 }
+
 
 .header-logo-hostinger {
     margin: 0;
@@ -113,10 +114,11 @@ img {
     padding: 11px 15px;
     align-items: center;
     background-color: rgb(255, 255, 255);
+    white-space: nowrap;
     border: #070707;
     border-radius: 8px;
     cursor: pointer;
-    display: inline-flex;
+    display: inline-block;
     gap: 8px;
     justify-content: center;
     position: relative;
@@ -129,6 +131,10 @@ img {
 .account-btn a:hover {
     background-color: #928e8e;
     border-radius: 8px;
+}
+
+.list-btn {
+    display: none;
 }
 
 /* SECCIÓN HERO */
@@ -147,6 +153,11 @@ img {
 
 .section-hero-content{
     box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 96px 0 96px;
     font-size: 16px;
     .subtitle_2{
     font-size: 20px;
@@ -167,12 +178,7 @@ img {
     align-items: center;
     border-radius: 4px;
     margin: 0 59px;
-    .subtitle_1{
-    font-size: 20px;
-    font-weight: 700px;
-    color: #8C85FF;
-    line-height: 24px;
-    }
+    
 }
 
 .hero-info{
@@ -185,6 +191,14 @@ img {
     margin: 0 0 24px 0;
 }
 
+.subtitle_1{
+    font-size: 20px;
+    font-weight: 700px;
+    color: #8C85FF;
+    line-height: 24px;
+    padding: 0 36px 0 0 ;
+    }
+
 .list{
     font-size: 16px;
     color:#FFFFFF;
@@ -192,7 +206,7 @@ img {
     align-items: center;
     margin: 0 0 24px 0;
     list-style-type:none;
-    margin: 2px;
+    margin: 0 0 8 0;
 }
 
 .span_1-hero-info{
@@ -232,14 +246,15 @@ img {
 
 .hero-img{
     margin: 0;
-    padding: o;
+    padding: 0;
     
 }
 
 .hero-img-1{
-    height: 412px;
-    width: 700px;
-    align-items: baseline;
+    height: 100%;
+    width: 800px;
+    margin: 0;
+    padding: 0;
 }
 
 .span-opinion{
@@ -250,7 +265,7 @@ img {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 8px;
+    gap: 4px;
 }
 
 .span-op2{
@@ -261,6 +276,7 @@ img {
     margin: 2px 4px 4px 0;
     display: inline-block;
     font-size: 14px;
+    font-weight: 600;
 }
 
 .span-op3{
@@ -279,6 +295,7 @@ img {
 .span-recomendation{
     color: #FFFFFF;
     font-size: 16px;
+    vertical-align: middle;
 }
 
 .span-recomendation-2{
@@ -384,4 +401,39 @@ img {
 .section-btn-empezar a:hover {
     background-color: #5025d1;
     cursor: pointer;
+}
+
+
+
+@media screen and (max-width: 1025px) {
+    header{
+        padding: 0 40px;
+    }
+    .menu-links-header{
+        display: none;
+    }
+    .btn-right-header{
+        display: none;
+    }
+    .account-btn{
+        display: none;
+    }
+    header .list-btn{
+        display: flex;
+        border: none;
+        font-size: 24px;
+
+    }
+    .header-logo-hostinger{
+        padding: 16px 0 16px 20px;
+    }
+    .section-hero-articles{
+        flex-direction: column;
+    }
+    .span-opinion{
+        flex-direction: column;
+    }
+    .section-migracion{
+        flex-direction: column;
+    }
 }
